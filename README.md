@@ -1,16 +1,33 @@
-## Hi there 👋
+# Morning, I'm RebeccaCanyon
 
-<!--
-**RebeccaCanyon/RebeccaCanyon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hobbyist developer · Rust & Linux
 
-Here are some ideas to get you started:
+### A few things about me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently building a small CLI tool
+- 📍 Based in Braga
+- 🌱 Learning Turkish and Mandarin
+- 💬 Ask me about side projects
+
+### Fun fact
+
+- ⚡ My first program was a calculator in BASIC.
+
+### Languages
+
+- Learning Ukrainian & Finnish
+
+### Toolbox
+
+- `Swift`
+- `Dart`
+- `JavaScript`
+- `Rust & WebAssembly`
+- `TypeScript & Next.js`
+- `TypeScript, React & Node.js`
+- `Go`
+
+### Off-screen
+
+- Never far from sci-fi movies
+- Happiest with a coffee and a blank page
